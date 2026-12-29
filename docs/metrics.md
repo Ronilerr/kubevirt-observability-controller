@@ -14,6 +14,7 @@
 | kubevirt_vm_non_running_status_last_transition_timestamp_seconds | `vm-status` | Metric | Counter | Virtual Machine last transition timestamp to paused/stopped status. |
 | kubevirt_vm_resource_limits | `vm-status` | Metric | Gauge | Resource limits set for a Virtual Machine. |
 | kubevirt_vm_resource_requests | `vm-status` | Metric | Gauge | Resources requested by Virtual Machine. |
+| kubevirt_vm_restart_required | `vm-status` | Metric | Gauge | 1 if the VirtualMachine has the RestartRequired condition set to True. 0 if the condition is false, absent, or unknown. |
 | kubevirt_vm_running_status_last_transition_timestamp_seconds | `vm-status` | Metric | Counter | Virtual Machine last transition timestamp to running status. |
 | kubevirt_vm_starting_status_last_transition_timestamp_seconds | `vm-status` | Metric | Counter | Virtual Machine last transition timestamp to starting status. |
 | kubevirt_vm_vnic_info | `vm-status` | Metric | Gauge | Details of Virtual Machine vNIC interfaces. |
